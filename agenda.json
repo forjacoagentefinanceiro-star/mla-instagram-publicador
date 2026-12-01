@@ -668,6 +668,26 @@
     "status": "pendente"
   },
   {
+    "id": "story-dezembro",
+    "when": "2026-12-01T10:35:00",
+    "type": "story",
+    "files": [
+      "media/v2/story_dezembro.jpg"
+    ],
+    "caption": "",
+    "status": "pendente"
+  },
+  {
+    "id": "feed-dezembro",
+    "when": "2026-12-01T17:00:00",
+    "type": "photo",
+    "files": [
+      "media/v2/feed_dezembro.jpg"
+    ],
+    "caption": "Obrigado, novembro! 🧡\nA cada mensagem, visita e container entregue, um muito obrigado.\nDezembro chegou, e que venham novos projetos. 🎄📦\n\nQual plano você quer tirar do papel antes do ano acabar? Conta nos comentários 👇\n\n💬 Chame no WhatsApp pelo link da bio: (47) 98917-3801. Pronta entrega em Itajaí/SC.\n\n#container #containerusado #itajai #dezembro #mlacontainers",
+    "status": "pendente"
+  },
+  {
     "id": "story-set-ter-01-12",
     "when": "2026-12-01T12:30:00",
     "type": "story",
