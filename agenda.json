@@ -873,5 +873,26 @@
     ],
     "caption": "",
     "status": "pendente"
+  },
+  {
+    "id": "story-set-seg-07-12",
+    "when": "2026-12-07T11:07:00",
+    "type": "story",
+    "files": [
+      "media/v2/prox_seg071.jpg",
+      "media/v2/prox_seg072.jpg"
+    ],
+    "caption": "",
+    "status": "pendente"
+  },
+  {
+    "id": "reel-quantas-caixas",
+    "when": "2026-12-07T17:00:00",
+    "type": "reel",
+    "files": [
+      "media/v2/reel_quantas_caixas.mp4"
+    ],
+    "caption": "Quantas caixas cabem num container de 20 pés? 📦\nChute antes do final e comenta: A, B ou C 👇\nManda pra quem sempre diz que não tem onde guardar as coisas.\n\n💬 WhatsApp na bio: (47) 98917-3801 · Itajaí/SC\n\n#container #containerusado #itajai #deposito #mlacontainers",
+    "status": "pendente"
   }
 ]
