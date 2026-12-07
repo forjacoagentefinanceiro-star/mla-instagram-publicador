@@ -736,7 +736,7 @@
     "when": "2026-12-10T17:00:00",
     "type": "reel",
     "files": [
-      "media/v2/reel_valdir_ep6.mp4"
+      "media/v2/reel_valdir_ep7_v3.mp4"
     ],
     "caption": "A Dona Cida tinha um sítio lindo, mas nenhum lugar para hospedar os visitantes... 🌄🐔\n\nAté o Valdir dar uma dica: um container. Ele chegou e virou um chalé de hospedagem no sítio! 📦✨\n\nVocê teria um chalé assim no seu terreno? Conta nos comentários 👇\n\n💬 Chame no WhatsApp pelo link da bio: (47) 98917-3801. Pronta entrega em Itajaí/SC. Frete sob consulta. Valor final depende do tipo e do ano.\n\n🎬 Episódio 7 de \"Histórias do Valdir\". Personagens fictícios, animação feita com IA.\n🎵 Música: \"Funkorama\", de Kevin MacLeod (incompetech.com), licença CC BY 4.0.\n\n#container #containerusado #itajai #chalecontainer #historiasdovaldir",
     "status": "pendente"
@@ -826,7 +826,7 @@
     "when": "2026-12-10T12:45:00",
     "type": "story",
     "files": [
-      "media/v2/prox_ep7h1.jpg"
+      "media/v2/prox_ep7h1_v2.jpg"
     ],
     "caption": "",
     "status": "pendente"
@@ -839,6 +839,39 @@
       "media/v2/reel_inspecao.mp4"
     ],
     "caption": "Container usado em ótimo estado existe? 🎮📦\n\nFizemos a inspeção no estilo videogame:\n✅ Vedação e travas\n✅ Piso e paredes\n✅ Estrutura\n\nQual nota você dá? Conta nos comentários 👇\n\nCada unidade pode ser vista pessoalmente no pátio antes de você comprar.\n\n💬 Chame no WhatsApp pelo link da bio: (47) 98917-3801. Pronta entrega em Itajaí/SC. Frete sob consulta. Valor final depende do tipo e do ano.\n\n🤖 Ilustrações criadas com inteligência artificial. Conteúdo no clima do lançamento do GTA 6, sem vínculo com a Rockstar Games.\n\n#gta6 #gtavi #container #containerusado #itajai",
+    "status": "pendente"
+  },
+  {
+    "id": "story-set-ter-08-12",
+    "when": "2026-12-08T12:30:00",
+    "type": "story",
+    "files": [
+      "media/v2/prox_ter081.jpg",
+      "media/v2/prox_ter082.jpg"
+    ],
+    "caption": "",
+    "status": "pendente"
+  },
+  {
+    "id": "story-set-qua-09-12",
+    "when": "2026-12-09T12:30:00",
+    "type": "story",
+    "files": [
+      "media/v2/prox_qua091.jpg",
+      "media/v2/prox_qua092.jpg"
+    ],
+    "caption": "",
+    "status": "pendente"
+  },
+  {
+    "id": "story-set-sex-11-12",
+    "when": "2026-12-11T12:30:00",
+    "type": "story",
+    "files": [
+      "media/v2/prox_sex111.jpg",
+      "media/v2/prox_sex112.jpg"
+    ],
+    "caption": "",
     "status": "pendente"
   }
 ]
