@@ -894,5 +894,57 @@
     ],
     "caption": "Quantas caixas cabem num container de 20 pés? 📦\nChute antes do final e comenta: A, B ou C 👇\nManda pra quem sempre diz que não tem onde guardar as coisas.\n\n💬 WhatsApp na bio: (47) 98917-3801 · Itajaí/SC\n\n#container #containerusado #itajai #deposito #mlacontainers",
     "status": "pendente"
+  },
+  {
+    "id": "story-ag-ter15-1412",
+    "when": "2026-12-15T12:30:00",
+    "type": "story",
+    "files": [
+      "media/agencia/2026-12-14/ter15_2.jpg"
+    ],
+    "caption": "",
+    "status": "pendente"
+  },
+  {
+    "id": "story-ag-qua16-1412",
+    "when": "2026-12-16T12:30:00",
+    "type": "story",
+    "files": [
+      "media/agencia/2026-12-14/qua16_2.jpg"
+    ],
+    "caption": "",
+    "status": "pendente"
+  },
+  {
+    "id": "story-ag-sex18-1412",
+    "when": "2026-12-18T12:30:00",
+    "type": "story",
+    "files": [
+      "media/agencia/2026-12-14/sex18_1.jpg",
+      "media/agencia/2026-12-14/sex18_2.jpg"
+    ],
+    "caption": "",
+    "status": "pendente"
+  },
+  {
+    "id": "story-ag-sab19-1412",
+    "when": "2026-12-19T12:30:00",
+    "type": "story",
+    "files": [
+      "media/agencia/2026-12-14/sab19_2.jpg"
+    ],
+    "caption": "",
+    "status": "pendente"
+  },
+  {
+    "id": "story-ag-dom20-1412",
+    "when": "2026-12-20T12:30:00",
+    "type": "story",
+    "files": [
+      "media/agencia/2026-12-14/dom20_1.jpg",
+      "media/agencia/2026-12-14/dom20_2.jpg"
+    ],
+    "caption": "",
+    "status": "pendente"
   }
 ]
