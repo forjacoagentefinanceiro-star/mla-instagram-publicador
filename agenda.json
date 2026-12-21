@@ -946,5 +946,139 @@
     ],
     "caption": "",
     "status": "pendente"
+  },
+  {
+    "id": "story-ag-ter22-2112",
+    "when": "2026-12-22T12:30:00",
+    "type": "story",
+    "files": [
+      "media/agencia/2026-12-21/st_ter22_1.jpg",
+      "media/agencia/2026-12-21/st_ter22_2.jpg"
+    ],
+    "caption": "",
+    "status": "pendente"
+  },
+  {
+    "id": "reel-ag-mila-2212",
+    "when": "2026-12-22T17:00:00",
+    "type": "reel",
+    "files": [
+      "media/agencia/2026-12-21/reel_mila_2212.mp4"
+    ],
+    "caption": "Qual tamanho de container serve pro SEU projeto? 📦 A Mila (personagem virtual, criada com IA) explica em 25 segundos. Conta pra gente o uso e a gente indica o ideal: WhatsApp no link da bio. #container #containerusado #itajai",
+    "status": "pendente"
+  },
+  {
+    "id": "story-ag-qua23-2112",
+    "when": "2026-12-23T12:30:00",
+    "type": "story",
+    "files": [
+      "media/agencia/2026-12-21/st_qua23_1.jpg",
+      "media/agencia/2026-12-21/st_qua23_2.jpg"
+    ],
+    "caption": "",
+    "status": "pendente"
+  },
+  {
+    "id": "reel-ag-mito-2312",
+    "when": "2026-12-23T17:00:00",
+    "type": "reel",
+    "files": [
+      "media/agencia/2026-12-21/reel_mito_2312.mp4"
+    ],
+    "caption": "Mito ou verdade? 🤔 Cada container é único, por isso o melhor é ver de perto. Agende a visita pelo WhatsApp (link da bio). #container #containerusado #itajai",
+    "status": "pendente"
+  },
+  {
+    "id": "feed-ag-natal-2412",
+    "when": "2026-12-24T10:00:00",
+    "type": "photo",
+    "files": [
+      "media/agencia/2026-12-21/feed_natal_2412.jpg"
+    ],
+    "caption": "Feliz Natal! 🎄 Obrigado por fazer a MLA crescer em 2026. Que o seu Natal seja de paz, saúde e muito espaço para o que importa. Boas festas de toda a equipe MLA Containers, Itajaí/SC. (Imagem criada com IA.) #mlacontainers #containers #itajai #natal",
+    "status": "pendente"
+  },
+  {
+    "id": "story-ag-natal-2412",
+    "when": "2026-12-24T12:30:00",
+    "type": "story",
+    "files": [
+      "media/agencia/2026-12-21/st_qui24_natal.jpg"
+    ],
+    "caption": "",
+    "status": "pendente"
+  },
+  {
+    "id": "reel-ag-natal-2412",
+    "when": "2026-12-24T17:00:00",
+    "type": "reel",
+    "files": [
+      "media/agencia/2026-12-21/reel_natal_2412.mp4"
+    ],
+    "caption": "Nossa árvore de Natal é feita de containers 🎄📦 Feliz Natal a você e sua família! MLA Containers, Itajaí/SC. (Animação criada por computador.) #mlacontainers #natal #containers",
+    "status": "pendente"
+  },
+  {
+    "id": "story-ag-sab26-2112",
+    "when": "2026-12-26T12:30:00",
+    "type": "story",
+    "files": [
+      "media/agencia/2026-12-21/st_sab26_1.jpg"
+    ],
+    "caption": "",
+    "status": "pendente"
+  },
+  {
+    "id": "reel-ag-patio-2612",
+    "when": "2026-12-26T17:00:00",
+    "type": "reel",
+    "files": [
+      "media/v2/reel_carga.mp4"
+    ],
+    "caption": "Assim sai um container do nosso pátio 🚛📦 Empilhadeira levanta, posiciona na carreta e segue para o cliente. Frete sob consulta: manda o CEP no WhatsApp (link da bio). #container #itajai #patiodecontainers",
+    "status": "pendente"
+  },
+  {
+    "id": "story-ag-dom27-2112",
+    "when": "2026-12-27T12:30:00",
+    "type": "story",
+    "files": [
+      "media/agencia/2026-12-21/st_dom27_1.jpg",
+      "media/agencia/2026-12-21/st_dom27_2.jpg"
+    ],
+    "caption": "",
+    "status": "pendente"
+  },
+  {
+    "id": "story-ag-seg28-2112",
+    "when": "2026-12-28T12:30:00",
+    "type": "story",
+    "files": [
+      "media/agencia/2026-12-21/st_seg28_1.jpg",
+      "media/agencia/2026-12-21/st_seg28_2.jpg"
+    ],
+    "caption": "",
+    "status": "pendente"
+  },
+  {
+    "id": "reel-ag-virada-2812",
+    "when": "2026-12-28T17:00:00",
+    "type": "reel",
+    "files": [
+      "media/agencia/2026-12-21/reel_virada_2812.mp4"
+    ],
+    "caption": "Feliz 2027! 🎆 Que o novo ano venha com muito espaço para os seus planos. Obrigado por estar com a MLA em 2026. (Cenas criadas com IA.) #mlacontainers #containers #itajai #2027",
+    "status": "pendente"
+  },
+  {
+    "id": "feed-ag-virada-3112",
+    "when": "2026-12-31T10:00:00",
+    "type": "photo",
+    "files": [
+      "media/agencia/2026-12-21/feed_virada_3112.jpg"
+    ],
+    "caption": "Feliz 2027! 🎆 Obrigado por 2026. Que venha muito espaço pela frente. MLA Containers, Itajaí/SC. (Imagem criada com IA.) #mlacontainers #containers #itajai #2027",
+    "status": "pendente"
   }
 ]
