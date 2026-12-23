@@ -1090,5 +1090,28 @@
     ],
     "caption": "Hoje celebramos o nascimento de Jesus. 🌟 Que o seu Natal seja de paz, amor e esperança. Equipe MLA Containers, Itajaí/SC. (Imagem criada com IA.) #natal #mlacontainers #itajai",
     "status": "pendente"
+  },
+  {
+    "id": "carrossel-ag-locacao-2912",
+    "when": "2026-12-29T10:00:00",
+    "type": "carousel",
+    "files": [
+      "media/agencia/2026-12-23/loc_1.jpg",
+      "media/agencia/2026-12-23/loc_2.jpg",
+      "media/agencia/2026-12-23/loc_3.jpg",
+      "media/agencia/2026-12-23/loc_4.jpg"
+    ],
+    "caption": "Container também se aluga 📦\n\nPouca gente sabe, mas a MLA faz locação de containers em Itajaí. Para obra, escritório, depósito ou evento, a gente explica como funciona e indica a melhor opção.\n\nConte o que você precisa no WhatsApp (47) 98917-3801 (link da bio).\n\n#locacaodecontainer #container #itajai #mlacontainers",
+    "status": "pendente"
+  },
+  {
+    "id": "story-ag-locacao-2912",
+    "when": "2026-12-29T12:30:00",
+    "type": "story",
+    "files": [
+      "media/agencia/2026-12-23/st_locacao.jpg"
+    ],
+    "caption": "",
+    "status": "pendente"
   }
 ]
